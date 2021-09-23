@@ -1,5 +1,7 @@
 Welcome to the CIS-486-TEAM wiki! brought to you by _Improved Journey_
 
+# Meet the Team
+
 ## Ashley 'Marguerite' Moore:
 * github: ashleymmoore 
 * gmail: ashleymmoore814@gmail.com 
@@ -35,3 +37,19 @@ Welcome to the CIS-486-TEAM wiki! brought to you by _Improved Journey_
 * phone: (256) 366-7820
 * Enneagram: 9 - Peacemaker
 * Applicable Skills: ???
+
+## Resources for Production:
+* [GitHub](github.com/CatalyticWeb/CIS-486-TEAM) _duh_
+* [Node.js](nodejs.org)
+* [Heroku](heroku.com)
+* Angular.js
+* JSON
+* Express Framework
+* Small collection of Programmatic Languages if necessary
+* MongoDB maybe
+* MySQL only if we have to
+
+## Process Information/Background:
+* Meetings were in-person, online, and hybrid
+* Git Projects for workflow overview
+* GitHub wiki for handling the background of the project (as you can see here).
