@@ -5,7 +5,15 @@ Welcome to the CIS-486-TEAM wiki! brought to you by _Improved Journey_
 * gmail: ashleymmoore814@gmail.com 
 * phone: (256) 701-2339
 * Enneagram: 8 - Challenger
-* Applicable Skills:
+* Applicable Skills: 
+     * Node.js
+    * Java 
+    * JavaScript 
+    * Python 
+    * SQL 
+    * JQuery 
+    * HTML 
+    * PHP
 
 ## Gregory 'Catalytic' Harrison: 
 * github: CatalyticWeb
