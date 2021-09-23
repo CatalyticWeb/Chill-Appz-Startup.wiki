@@ -21,6 +21,13 @@ Welcome to the CIS-486-TEAM wiki! brought to you by _Improved Journey_
 * phone: (256) 980-9584
 * Enneagram: 4 - Achiever
 * Applicable Skills: 
+    * Full-Stack Development
+    * System Administration
+    * Cyber Security Administration
+* Interests and Hobbies:
+    * Tabletop and Video Games
+    * Playing and Listen to Music
+    * Reading about Technology
 
 ## David 'Tom' Cozart:
 * github: t.cozartII
