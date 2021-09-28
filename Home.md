@@ -8,7 +8,7 @@ Welcome to the CIS-486-TEAM wiki! brought to you by _Improved Journey_
 * phone: (256) 701-2339
 * Enneagram: 8 - Challenger
     * Strength: decisive
-    * Weaknesse: controlling
+    * Weakness: controlling
 * Applicable Skills: 
      * Node.js
     * Java 
@@ -25,7 +25,7 @@ Welcome to the CIS-486-TEAM wiki! brought to you by _Improved Journey_
 * phone: (256) 980-9584
 * Enneagram: 4 - Achiever
     * Strength: creative
-    * Weaknesse: dramatic
+    * Weakness: dramatic
 * Applicable Skills: 
     * Full-Stack Development
     * System Administration
@@ -41,7 +41,7 @@ Welcome to the CIS-486-TEAM wiki! brought to you by _Improved Journey_
 * phone: (256) 366-7820
 * Enneagram: 9 - Peacemaker
     * Strength: open-minded
-    * Weaknesse: avoidant
+    * Weakness: avoidant
 * Applicable Skills: ???
 
 ## Resources for Production:
