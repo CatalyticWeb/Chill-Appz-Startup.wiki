@@ -1,5 +1,5 @@
 ## ChillAppz 
-**By Ashley Moore, Gregory Harrison, Tom Cozart**
+**By Ashley Moore, Gregory 'Chase' Harrison, Tom Cozart**
 
 **As a** forgetful person 
 
