@@ -1,5 +1,6 @@
 ## ChillAppz 
-### By Ashley Moore, Gregory Harrison, Tom Cozart
+**By Ashley Moore, Gregory Harrison, Tom Cozart**
+
 **As a** forgetful person 
 
 **I want** to not have soda explode in my freezer
