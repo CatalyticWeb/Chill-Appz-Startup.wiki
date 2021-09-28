@@ -1,4 +1,3 @@
-# Project Proposal
 ## ChillAppz by Ashley Moore, Gregory Harrison, Tom Cozart
 **As a** forgetful person 
 
