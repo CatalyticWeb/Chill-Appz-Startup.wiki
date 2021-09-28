@@ -24,8 +24,8 @@ Welcome to the CIS-486-TEAM wiki! brought to you by _Improved Journey_
 * gmail: gchaseh52@gmail.com  
 * phone: (256) 980-9584
 * Enneagram: 4 - Achiever
-    * Strengths: creative
-    * Weaknesses: dramatic
+    * Strength: creative
+    * Weaknesse: dramatic
 * Applicable Skills: 
     * Full-Stack Development
     * System Administration
@@ -40,8 +40,8 @@ Welcome to the CIS-486-TEAM wiki! brought to you by _Improved Journey_
 * gmail: tom.cozart5@gmail.com
 * phone: (256) 366-7820
 * Enneagram: 9 - Peacemaker
-    * Strengths: open-minded
-    * Weaknesses: avoidant
+    * Strength: open-minded
+    * Weaknesse: avoidant
 * Applicable Skills: ???
 
 ## Resources for Production:
