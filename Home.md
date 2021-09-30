@@ -42,7 +42,7 @@ Welcome to the CIS-486-TEAM wiki! brought to you by _Improved Journey_
 * Enneagram: 9 - Peacemaker
     * Strength: open-minded
     * Weakness: avoidant
-* Applicable Skills: ???
+* Applicable Skills: TBD
 
 ## Resources for Production:
 * [GitHub](github.com/CatalyticWeb/CIS-486-TEAM) _duh_
