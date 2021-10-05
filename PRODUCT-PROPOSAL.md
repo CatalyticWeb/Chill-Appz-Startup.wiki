@@ -29,3 +29,5 @@ The Walmart App, Publix App, Beerometer
 ### Approach
 
 We are using a SCRUM Approach to accomplish meaningful amounts of our project in sprints to get things done in an iterative way. This will allow us the option of making adjustments and corrections as they come up, instead of making corrections when we produce a more final working project. This makes the process of correcting easier as well, and prevents us from falling into the trap of over committal.
+
+### Check it out here (Working Model to come)
