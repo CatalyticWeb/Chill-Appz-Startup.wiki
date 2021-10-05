@@ -16,6 +16,12 @@ The app will allow you to first choose what type of container you are putting in
 ### Chillappz diagram
 ![Chillappz diagram](https://github.com/CatalyticWeb/Chill-Appz-Startup/blob/a1e711d047e18a8c95098f6444939a7a91ef5c69/Pictures/chillapzdiagram.png)
 
+## About the Meta: Methodology
+
 ### Influences
 
+The Walmart App, Publix App, Beerometer
 
+### Approach
+
+We are using a SCRUM Approach to accomplish meaningful amounts of our project in sprints to get things done in an iterative way. This will allow us the option of making adjustments and corrections as they come up, instead of making corrections when we produce a more final working project. This makes the process of correcting easier as well, and prevents us from falling into the trap of over committal.
