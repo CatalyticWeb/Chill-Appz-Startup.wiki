@@ -38,10 +38,12 @@ The old way of doing this would be to set a timer or have exploded soda in your 
 The Walmart App
  * Friendly user layout with info panels that act as buttons (see below).
 
+![WalmartAppImage](https://github.com/CatalyticWeb/Chill-Appz-Startup/blob/main/Pictures/walmartApp.PNG?raw=true)
+
 Publix App
  * Same idea as the walmart app, These "Cards" are very user friendly as they just scream "tap me to perform an action."
 
-![](https://play-lh.googleusercontent.com/wKKajldFbZQQN4P_a1XWVZGJqcoXI1smaU7RrFJZ97NomvYQOvyoGW-csXVzNlivsg=w1034-h752-rw)
+![PublixAppImage](https://raw.githubusercontent.com/CatalyticWeb/Chill-Appz-Startup/main/Pictures/publixApp.PNG)
 
 Beerometer
  * A less user friendly item, but it has the right functionality for the job, timer: check. Selection of type of container: check. Reminder: well kinda. The reminder function does not work on this app, but that is just another opportunity for Chill-Appz to save the day (and your freezer).
