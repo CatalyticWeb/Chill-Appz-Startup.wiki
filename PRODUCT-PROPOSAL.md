@@ -15,3 +15,7 @@ The app will allow you to first choose what type of container you are putting in
 
 ### Chillappz diagram
 ![Chillappz diagram](https://github.com/CatalyticWeb/Chill-Appz-Startup/blob/a1e711d047e18a8c95098f6444939a7a91ef5c69/Pictures/chillapzdiagram.png)
+
+### Influences
+
+
