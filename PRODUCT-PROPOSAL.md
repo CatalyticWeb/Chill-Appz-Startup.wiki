@@ -1,5 +1,5 @@
 ## ChillAppz 
-**By Ashley Moore, Gregory 'Chase' Harrison, David Cozart** [Meet the team](https://github.com/CatalyticWeb/Chill-Appz-Startup/wiki)
+**By Ashley Moore, Gregory 'Chase' Harrison, David Cozart** ------> [Meet the team](https://github.com/CatalyticWeb/Chill-Appz-Startup/wiki)
 
 **As a** forgetful person 
 
