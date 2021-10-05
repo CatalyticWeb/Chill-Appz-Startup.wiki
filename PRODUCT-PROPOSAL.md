@@ -15,7 +15,18 @@ Soda is often left in the freezer in order to chill fast, but if left in too lon
 
 ## Process
  
-The app will allow you to first choose what type of container you are putting in the freezer (glass, bottle, or can), and the quantity (single, double, 6-pack, or 12-pack). After that, the user will select the starting temperature of the beverage from a list of given options. From there, the user will select a time of how long they would like to leave their drink in the freezer to determine how cold it will be. The app will then notify the user on their device when the drink is ready. If the user ignores the notification, the app will remind them again in 2 minutes with another notification. If the drink is about to explode, the app will send a notification that does something different than the others, such as buzz the phone until the user acknowledges it. The old way of doing this would be to set a timer or have exploded soda in your freezer, but with ChillAppz, you can get a perfectly chilled drink with your specific customizations. It only takes less then a minute to use the app to set up your drink in the freezer. ChillAppz makes it easy and accessible to get a drink that is just right for you.
+* First, choose what type of container you are putting in the freezer (glass, bottle, or can).
+* Then, select the quantity (single, double, 6-pack, or 12-pack). 
+* After that, the user will select the starting temperature of the beverage from a list of given options.
+* From there, the user will select a time of how long they would like to leave their drink in the freezer to determine how cold it will be.
+* The app will then notify the user on their device when the drink is ready.
+
+* If the user ignores the notification, the app will remind them again in 2 minutes with another notification.
+* If the drink is about to explode, the app will send a notification that does something different than the others, such as buzz the phone until the user acknowledges it.
+
+## Just a Better Way
+
+The old way of doing this would be to set a timer or have exploded soda in your freezer, but with ChillAppz, you can get a perfectly chilled drink with your specific customizations. It only takes less then a minute to use the app to set up your drink in the freezer. ChillAppz makes it easy and accessible to get a drink that is just right for you.
 
 ### Chillappz diagram
 ![Chillappz diagram](https://github.com/CatalyticWeb/Chill-Appz-Startup/blob/a1e711d047e18a8c95098f6444939a7a91ef5c69/Pictures/chillapzdiagram.png)
