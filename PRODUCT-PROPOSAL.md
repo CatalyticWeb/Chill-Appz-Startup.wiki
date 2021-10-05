@@ -17,4 +17,4 @@ The app will allow you to first choose what type of container you are putting in
 Click [here](https://www.figma.com/file/Amhn7nhF13zyeMcBtlfKe9/Chill-App?node-id=1%3A21) to view our model.
 
 ### Chillappz diagram
-![This is an image](chillapzdiagram.png)
+)
